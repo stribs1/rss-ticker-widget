@@ -1,0 +1,39 @@
+[
+    {
+        "name": "Ars Technica",
+        "url": "https://feeds.arstechnica.com/arstechnica/index",
+        "cache": "/home/pi/.cache/rss/arstechnica.json",
+        "refresh_seconds": 300
+    },
+    {
+        "name": "Post Millennial",
+        "url": "https://www.thepostmillennial.com/feed.xml",
+        "cache": "/home/pi/.cache/rss/postmillennial.json",
+        "refresh_seconds": 300
+    },
+    {
+        "name": "RealClearDefense",
+        "url": "https://www.realcleardefense.com/index.xml",
+        "cache": "/home/pi/.cache/rss/realcleardefense.json",
+        "refresh_seconds": 300
+    },
+    {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/feed/",
+        "cache": "/home/pi/.cache/rss/thedecoder.json",
+        "refresh_seconds": 300
+    },
+    {
+        "name": "The Hub",
+        "url": "https://thehub.ca/feed/",
+        "cache": "/home/pi/.cache/rss/thehub.json",
+        "refresh_seconds": 300,
+        "fetch_full_text": true
+    },
+    {
+        "name": "ZeroHedge",
+        "url": "https://feeds.feedburner.com/zerohedge/feed",
+        "cache": "/home/pi/.cache/rss/zerohedge.json",
+        "refresh_seconds": 300
+    }
+]
